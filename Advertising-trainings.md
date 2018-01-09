@@ -3,7 +3,7 @@
 
 ## Template schedule for advertising trainings:
 ### For an open training
-Open training means there are no RSVPs requires, no registration, and no real cap on attendance
+Open training means there are no RSVPs required, no registration for attendance, and no real cap on attendance
 * publicize training - 6 months out
 * publicize training - 5 months out
 * publicize training - 4 months out
@@ -12,7 +12,9 @@ Open training means there are no RSVPs requires, no registration, and no real ca
 * publicize training - 1 month out
 * publicize training - 3 weeks out
 * publicize training - 2 weeks out
-*  publicize training - 1 weeks out
+* publicize training - 1 weeks out
 * publicize training - 2 days prior
 * publicize training - morning of
 * publicize training - 15 minutes before start
+
+### For a training with registered attendance
