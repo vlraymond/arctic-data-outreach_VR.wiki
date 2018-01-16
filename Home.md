@@ -7,3 +7,6 @@ Welcome to the arctic-data-outreach wiki!
 * Access social media accounts
 * Access support accounts
 
+Where can I find...?
+* [Abstracts and blurbs we use for conferences](/Abstracts)
+
