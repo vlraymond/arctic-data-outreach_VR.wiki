@@ -1,7 +1,7 @@
 Welcome to the arctic-data-outreach wiki!
 
 ## How do we...?:
-* [Advertising trainings](https://github.com/vlraymond/arctic-data-outreach/wiki/Advertising-trainings)
+* [Advertise trainings](https://github.com/vlraymond/arctic-data-outreach/wiki/Advertising-trainings)
 * [Store and access training materials - public](http://training.arcticdata.io/)
 * [Store and access training materials - internal](https://github.com/NCEAS/arctic-data-training)
 * Access social media accounts
