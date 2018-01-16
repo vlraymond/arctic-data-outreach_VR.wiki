@@ -8,5 +8,5 @@ Welcome to the arctic-data-outreach wiki!
 * Access support accounts
 
 Where can I find...?
-* [Abstracts and blurbs we use for conferences](/Abstracts)
+* [Abstracts and blurbs we use for conferences](./wiki/Abstracts)
 
